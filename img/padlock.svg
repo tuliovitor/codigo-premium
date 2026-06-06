@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" fill="none">
+  <defs>
+    <linearGradient id="lockGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00C8FF"/>
+      <stop offset="100%" stop-color="#7B3FFF"/>
+    </linearGradient>
+    <linearGradient id="shackleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00C8FF"/>
+      <stop offset="100%" stop-color="#7B3FFF"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Shackle (arc) -->
+  <path d="M35 60 L35 35 C35 16 85 16 85 35 L85 60" stroke="url(#shackleGrad)" stroke-width="8" stroke-linecap="round" fill="none" filter="url(#glow)"/>
+  <!-- Shackle corner accents -->
+  <rect x="29" y="54" width="12" height="12" rx="2" fill="url(#lockGrad)" opacity="0.6"/>
+  <rect x="79" y="54" width="12" height="12" rx="2" fill="url(#lockGrad)" opacity="0.6"/>
+  <!-- Main body -->
+  <rect x="15" y="60" width="90" height="72" rx="12" fill="url(#lockGrad)" opacity="0.12"/>
+  <rect x="15" y="60" width="90" height="72" rx="12" stroke="url(#lockGrad)" stroke-width="1.5"/>
+  <!-- Circuit lines on body -->
+  <line x1="15" y1="82" x2="35" y2="82" stroke="#00C8FF" stroke-width="0.8" opacity="0.5"/>
+  <line x1="85" y1="82" x2="105" y2="82" stroke="#7B3FFF" stroke-width="0.8" opacity="0.5"/>
+  <line x1="15" y1="108" x2="30" y2="108" stroke="#00C8FF" stroke-width="0.8" opacity="0.4"/>
+  <line x1="90" y1="108" x2="105" y2="108" stroke="#7B3FFF" stroke-width="0.8" opacity="0.4"/>
+  <!-- Corner tech accents -->
+  <rect x="15" y="60" width="10" height="10" rx="0" fill="none" stroke="#00C8FF" stroke-width="1.5"/>
+  <rect x="95" y="60" width="10" height="10" rx="0" fill="none" stroke="#7B3FFF" stroke-width="1.5"/>
+  <rect x="15" y="122" width="10" height="10" rx="0" fill="none" stroke="#00C8FF" stroke-width="1.5"/>
+  <rect x="95" y="122" width="10" height="10" rx="0" fill="none" stroke="#7B3FFF" stroke-width="1.5"/>
+  <!-- Keyhole outer circle -->
+  <circle cx="60" cy="92" r="16" fill="none" stroke="url(#lockGrad)" stroke-width="1.5" filter="url(#glow)"/>
+  <circle cx="60" cy="92" r="16" fill="url(#lockGrad)" opacity="0.08"/>
+  <!-- Keyhole shape -->
+  <circle cx="60" cy="88" r="6" fill="url(#lockGrad)" opacity="0.9"/>
+  <path d="M55 94 L60 108 L65 94 Z" fill="url(#lockGrad)" opacity="0.9"/>
+  <!-- Scan line decoration -->
+  <line x1="30" y1="70" x2="90" y2="70" stroke="#00C8FF" stroke-width="0.5" opacity="0.3" stroke-dasharray="4 4"/>
+  <line x1="30" y1="120" x2="90" y2="120" stroke="#7B3FFF" stroke-width="0.5" opacity="0.3" stroke-dasharray="4 4"/>
+</svg>
